@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Fool and Soul</title>
+  <style>
+/* Стили остаются такими же */
+:root {
+    --bg: #0d0d1a;
+    --surface: #1e1e35;
+    --text: #f0f0ff;
+    --text-muted: #b8b8e0;
+    --accent: #7a6aec;
+    --border: #444466;
+    --shadow: rgba(0, 0, 0, 0.4);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.game-title {
+    font-size: 1.8rem;
+    margin: 0.3rem 0;
+    color: #ffffff;
+}
+
+.meta {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.content {
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 6px 20px var(--shadow);
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.35rem;
+    margin: 1.8rem 0 1rem;
+    color: #e6e6ff;
+}
+
+h3 {
+    font-size: 1.15rem;
+    margin: 1.4rem 0 0.8rem;
+    color: #d6d6ff;
+}
+
+p, ul, ol {
+    margin-bottom: 1rem;
+}
+
+ul, ol {
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.signature {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+.last-updated {
+    text-align: center;
+    margin-top: 2.5rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+@media (max-width: 600px) {
+    .container { padding: 1.5rem 1rem; }
+    .content { padding: 1.5rem; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.25rem; }
+}
+
+  </style>
+  <script>
+const gameConfigs = {
+    'default': {
+        title: 'Fool and Soul',
+        author: 'Dmitry Zhukov',
+        website: 'mailto:dmitry.zhukov.games@yandex.ru',
+        version: '1.0',
+        lastUpdated: '11.14.2025',
+        sections: [
+            {
+                heading: '1. Information We Collect',
+                content: `
+              <p>The game may collect the following types of data:</p>
+              <ul>
+                <li><strong>Technical Data:</strong> Device UID (anonymous identifier), device information, OS version, technical specifications;</li>
+                <li><strong>Usage Data:</strong> Session times, crash analytics, game progress, feature usage statistics;</li>
+                <li><strong>Advertising Identifier:</strong> For personalized advertising offers and ad performance analysis;</li>
+                <li><strong>Gameplay Data:</strong> Achievements, in-game statistics, game settings, progress saves.</li>
+              </ul>
+              <p>All data is collected in anonymized form and does not contain information that directly identifies the user.</p>
+            `
+            },
+            {
+                heading: '2. Legal Basis for Processing',
+                content: `
+              <p>We process your data based on the following legal grounds:</p>
+              <ul>
+                <li><strong>Consent:</strong> By using the app, you consent to data processing;</li>
+                <li><strong>Contractual Necessity:</strong> Processing is necessary for providing game functionality;</li>
+                <li><strong>Legitimate Interests:</strong> App usage analysis, service improvement, fraud prevention.</li>
+              </ul>
+              <p><strong>Important:</strong> Since all data is collected in anonymized form and cannot be linked to specific users, 
+              individual withdrawal of consent for data processing is technically impossible. To completely stop data processing, 
+              please uninstall the application from your device.</p>
+            `
+            },
+            {
+                heading: '3. Purposes of Data Collection',
+                content: `
+              <p>Collected data is used for the following purposes:</p>
+              <ul>
+                <li>Ensuring game functionality, stability, and security;</li>
+                <li>Analyzing and improving gaming experience, developing new features;</li>
+                <li>Personalizing advertising content and game recommendations;</li>
+                <li>Preventing fraud, rule violations, and technical abuse;</li>
+                <li>Providing technical support to users;</li>
+                <li>Complying with legal requirements.</li>
+              </ul>
+            `
+            },
+            {
+                heading: '4. Data Processing and Storage',
+                content: `
+              <p>All data is processed automatically using computer systems and is not subject to manual processing.</p>
+              
+              <p><strong>Data Retention Periods:</strong></p>
+              <ul>
+                <li>Technical and usage data: 3 years from last activity;</li>
+                <li>Game progress data: For the duration of the game account;</li>
+                <li>Advertising identifiers: According to advertising platform policies, but no more than 3 years;</li>
+                <li>Financial transaction data: 5 years in accordance with tax requirements.</li>
+              </ul>
+              
+              <p>The Developer takes reasonable measures to protect data from unauthorized access.</p>
+            `
+            },
+            {
+                heading: '5. Data Sharing with Third Parties',
+                content: `
+              <p>The Developer <strong>does not share</strong> collected data with third parties, except in the following cases:</p>
+              <ul>
+                <li>When required by applicable legislation;</li>
+                <li>For analytical services (Google Analytics, Firebase Analytics, etc.) in anonymized form;</li>
+                <li>For advertising networks integration (only advertising identifier);</li>
+                <li>During business reorganization or sale.</li>
+              </ul>
+            `
+            },
+            {
+                heading: '6. International Data Transfers',
+                content: `
+              <p>Primary data processing occurs within the country where the Developer is based. 
+              When using third-party services located in other countries, data transfer occurs 
+              only when adequate data protection measures are in place, in accordance with 
+              international data protection standards.</p>
+              
+              <p>We ensure that all international data transfers comply with applicable 
+              data protection laws and provide appropriate safeguards for your information.</p>
+            `
+            },
+            {
+                heading: '7. Cookies and Similar Technologies',
+                content: `
+              <p>The application uses the following technologies:</p>
+              <ul>
+                <li><strong>Technical cookies and local storage:</strong> Necessary for basic app operation;</li>
+                <li><strong>Analytical cookies:</strong> For usage statistics and improving functionality;</li>
+                <li><strong>Advertising identifiers:</strong> For ad personalization and measurement.</li>
+              </ul>
+              
+              <p>You can manage these technologies through your device settings.</p>
+            `
+            },
+            {
+                heading: '8. Stopping Data Processing',
+                content: `
+              <p>Since all collected data is anonymized and cannot be associated with specific users, 
+              individual withdrawal of consent for personal data processing is technically not possible.</p>
+              
+              <p><strong>To completely stop processing your data:</strong></p>
+              <ul>
+                <li>Uninstall the application from your device;</li>
+              </ul>
+              
+              <p>After uninstalling the application, collection of new data stops, and existing anonymized data 
+              is retained according to established retention periods.</p>
+            `
+            }
+        ]
+    },
+
+    'current-game': {
+        title: 'Fool and Soul',
+        author: 'Dmitry Zhukov',
+        override: {}
+    }
+};
+
+const currentGameKey = 'current-game';
+
+function render() {
+    const config = { ...gameConfigs['default'], ...gameConfigs[currentGameKey] };
+
+    document.getElementById('game-title').textContent = config.title;
+    document.getElementById('game-meta').innerHTML = `
+      Version ${config.version} &bull; 
+      Developer: ${config.author} &bull; 
+      <a href="${config.website}">Email</a>
+    `;
+    document.getElementById('game-name-inline').textContent = config.title;
+    document.getElementById('author-inline').textContent = config.author;
+
+    const sectionsContainer = document.getElementById('dynamic-sections');
+    let html = '';
+    for (const section of config.sections) {
+        const content = config.override?.[section.heading] || section.content;
+        html += `<h2>${section.heading}</h2>${content}`;
+    }
+    sectionsContainer.innerHTML = html;
+}
+
+
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Dmitry <span>Zhukov</span> Games</div>
+      <div class="game-title" id="game-title">—</div>
+      <div class="meta" id="game-meta">—</div>
+    </header>
+
+    <div class="content">
+      <h1>Privacy Policy</h1>
+
+      <p id="intro-paragraph">
+        This Privacy Policy describes how the game <strong id="game-name-inline">—</strong>,
+        developed by <span id="author-inline">—</span> (hereinafter — "Developer"),
+        collects, uses, and protects your data in accordance with applicable data protection laws.
+        By using this application, you consent to the processing of your data in accordance with this Policy.
+      </p>
+
+      <div id="dynamic-sections">
+        <!-- Sections will be inserted by JS -->
+      </div>
+
+      <h2>9. Contact Information</h2>
+      <p>
+        For any questions related to the processing of your data, you can contact the Developer:
+      </p>
+      <ul>
+        <li>Email: <a href="mailto:dmitry.zhukov.games@yandex.ru">dmitry.zhukov.games@yandex.ru</a></li>
+      </ul>
+
+      <div class="signature">
+        Sincerely, <strong>Dmitry Zhukov</strong> - Game Developer
+      </div>
+    </div>
+  </div>
+
+  <script>
+    gameConfigs['current-game'] = {
+      title: 'Fool and Soul',
+      author: 'Dmitry Zhukov',
+      override: {}
+    };
+
+    render();
+  </script>
+</body>
+
+</html>
