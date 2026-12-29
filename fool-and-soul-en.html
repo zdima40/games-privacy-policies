@@ -6,132 +6,121 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy | Fool and Soul</title>
   <style>
-/* Стили остаются такими же */
-:root {
-    --bg: #0d0d1a;
-    --surface: #1e1e35;
-    --text: #f0f0ff;
-    --text-muted: #b8b8e0;
-    --accent: #7a6aec;
-    --border: #444466;
-    --shadow: rgba(0, 0, 0, 0.4);
-}
+    :root {
+      color-scheme: dark;
+      --canvas: #151619;
+      --ink: #f3f4f6;
+      --body: #d0d3d9;
+      --secondary: #a8aeb9;
+      --line: #34373e;
+      --link: #98c5fb;
+    }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--body);
+      font: 1.0625rem/1.7 system-ui, -apple-system, "Segoe UI", sans-serif;
+      overflow-wrap: anywhere;
+      -webkit-text-size-adjust: 100%;
+    }
 
-body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background-color: var(--bg);
-    color: var(--text);
-    line-height: 1.7;
-}
+    .container {
+      width: min(45rem, 100% - 2 * clamp(1.25rem, 5vw, 2rem));
+      margin: 0 auto;
+      padding-bottom: 4rem;
+    }
 
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 2rem 1.5rem;
-}
+    header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .25rem 1rem;
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--line);
+    }
 
-header {
-    text-align: center;
-    margin-bottom: 2.5rem;
-    padding-bottom: 1.2rem;
-    border-bottom: 1px solid var(--border);
-}
+    .game-title {
+      font-size: 1.125rem;
+      letter-spacing: -.025em;
+    }
 
-.logo {
-    font-size: 1.6rem;
-    margin-bottom: 0.6rem;
-}
+    .logo, .meta, .signature {
+      font-size: .9375rem;
+      color: var(--secondary);
+    }
 
-.logo span {
-    color: var(--accent);
-}
+    h1, h2, strong, .game-title {
+      color: var(--ink);
+      font-weight: 600;
+    }
 
-.game-title {
-    font-size: 1.8rem;
-    margin: 0.3rem 0;
-    color: #ffffff;
-}
+    h1 {
+      font-size: clamp(2.25rem, 6vw, 3.25rem);
+      line-height: 1.12;
+      letter-spacing: -.045em;
+      margin: clamp(2rem, 6vw, 3rem) 0 .75rem;
+    }
 
-.meta {
-    font-size: 0.95rem;
-    color: var(--text-muted);
-}
+    .meta { text-wrap: pretty; }
+    #intro-paragraph { margin-top: 2rem; }
+    h2 {
+      margin: 2.5rem 0 1rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--line);
+      font-size: clamp(1.3rem, 3vw, 1.5rem);
+      line-height: 1.3;
+      letter-spacing: -.025em;
+      text-wrap: balance;
+    }
 
-.content {
-    background: var(--surface);
-    border-radius: 12px;
-    padding: 2rem;
-    box-shadow: 0 6px 20px var(--shadow);
-}
+    p, ul { margin: 1rem 0; }
+    ul { padding-left: 1.25rem; }
+    li { padding-left: .25rem; }
+    li + li { margin-top: .5rem; }
+    li::marker { color: #949ba6; font-size: .85em; }
 
-h1 {
-    font-size: 1.8rem;
-    margin-bottom: 1.5rem;
-    color: #ffffff;
-    text-align: center;
-}
+    a { color: var(--link); text-underline-offset: .18em; }
+    a:hover { color: var(--ink); }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
-h2 {
-    font-size: 1.35rem;
-    margin: 1.8rem 0 1rem;
-    color: #e6e6ff;
-}
+    .signature {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+    }
 
-h3 {
-    font-size: 1.15rem;
-    margin: 1.4rem 0 0.8rem;
-    color: #d6d6ff;
-}
+    @media (max-width: 32rem) {
+      body { font-size: 1rem; }
+      header { padding: 1.25rem 0; }
+      .logo, .meta { font-size: .875rem; }
+      #intro-paragraph { margin-top: 1.5rem; }
+      h2 { margin-top: 2rem; padding-top: 1.5rem; }
+    }
 
-p, ul, ol {
-    margin-bottom: 1rem;
-}
+    @media (max-width: 22rem) {
+      .meta { font-size: .8125rem; }
+    }
 
-ul, ol {
-    padding-left: 1.5rem;
-}
-
-li {
-    margin-bottom: 0.5rem;
-}
-
-a {
-    color: var(--accent);
-    text-decoration: none;
-}
-
-a:hover {
-    text-decoration: underline;
-}
-
-.signature {
-    margin-top: 2rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--border);
-    font-style: italic;
-    color: var(--text-muted);
-}
-
-.last-updated {
-    text-align: center;
-    margin-top: 2.5rem;
-    font-size: 0.9rem;
-    color: var(--text-muted);
-}
-
-@media (max-width: 600px) {
-    .container { padding: 1.5rem 1rem; }
-    .content { padding: 1.5rem; }
-    h1 { font-size: 1.6rem; }
-    h2 { font-size: 1.25rem; }
-}
-
+    @media print {
+      :root {
+        color-scheme: light;
+        --canvas: white;
+        --ink: black;
+        --body: #222;
+        --secondary: #414141;
+        --line: #ccc;
+      }
+      body { font-size: 11pt; }
+      .container { width: 100%; padding-bottom: 0; }
+      h1 { font-size: 24pt; margin-top: 1.5rem; }
+      h2 { font-size: 15pt; margin-top: 1.5rem; padding-top: 1rem; }
+      h1, h2, .meta { break-after: avoid; }
+      li, .signature { break-inside: avoid; }
+      a { color: inherit; }
+    }
   </style>
   <script>
 const gameConfigs = {
@@ -291,13 +280,13 @@ function render() {
 <body>
   <div class="container">
     <header>
-      <div class="logo">Dmitry <span>Zhukov</span> Games</div>
       <div class="game-title" id="game-title">—</div>
-      <div class="meta" id="game-meta">—</div>
+      <div class="logo">Dmitry <span>Zhukov</span> Games</div>
     </header>
 
-    <div class="content">
+    <main class="content">
       <h1>Privacy Policy</h1>
+      <div class="meta" id="game-meta">—</div>
 
       <p id="intro-paragraph">
         This Privacy Policy describes how the game <strong id="game-name-inline">—</strong>,
@@ -321,7 +310,7 @@ function render() {
       <div class="signature">
         Sincerely, <strong>Dmitry Zhukov</strong> - Game Developer
       </div>
-    </div>
+    </main>
   </div>
 
   <script>
